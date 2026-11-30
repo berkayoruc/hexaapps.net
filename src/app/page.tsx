@@ -238,7 +238,7 @@ export default function Home() {
                 <div className="flex flex-wrap items-center gap-3 pt-1 sm:pt-3">
                   <StoreBadges
                     onDark
-                    appURL="https://apps.apple.com/tr/app/trim-tend/id6822917300"
+                    appURL="https://apps.apple.com/app/apple-store/id6822917300?pt=124242067&ct=ig_bio&mt=8"
                     androidAppUrl="https://play.google.com/store/apps/details?id=com.hexaapps.trimgardentend"
                   />
                   <Link href="/apps/trim-and-tend" className="px-2 py-3.5 font-semibold text-sun hover:underline">

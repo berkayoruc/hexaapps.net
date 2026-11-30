@@ -69,7 +69,7 @@ export default function Apps({
 }) {
   const appURL = "https://apps.apple.com/app/apple-store/id6822917300?pt=124242067&ct=ig_bio&mt=8";
   const androidAppUrl =
-    "https://play.google.com/store/apps/details?id=com.hexaapps.trimgardentend";
+    "https://play.google.com/store/apps/details?id=com.hexaapps.trimgardentend&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dig_bio";
   const appName = "Trim & Tend";
 
   if (searchParams?.review === "true") {

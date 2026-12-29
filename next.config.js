@@ -24,9 +24,15 @@ const nextConfig = {
         source: `${HARITA_PATH}/_vercel/:path*`,
         destination: `${HARITA_ORIGIN}/_vercel/:path*`,
       },
+      // Listed separately: on Vercel an empty :path* leaves a trailing slash on
+      // the destination, which the target redirects away, causing a loop.
       {
-        source: `${HARITA_PATH}/:path*`,
-        destination: `${HARITA_ORIGIN}${HARITA_PATH}/:path*`,
+        source: HARITA_PATH,
+        destination: `${HARITA_ORIGIN}${HARITA_PATH}`,
+      },
+      {
+        source: `${HARITA_PATH}/:path+`,
+        destination: `${HARITA_ORIGIN}${HARITA_PATH}/:path+`,
       },
     ];
   },

@@ -10,6 +10,7 @@ const EXTRA_PATHS = [
   "/apps/blurry/terms",
   "/apps/find-my-thing/privacy",
   "/apps/find-my-thing/terms",
+  "/apps/harita-2026-alimlari",
   "/berkay",
   "/alihan",
 ];

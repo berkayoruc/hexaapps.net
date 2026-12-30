@@ -2,6 +2,7 @@ import type { StaticImageData } from "next/image";
 import trimAndTend from "../apps/assets/screenshot-trim-and-tend.png";
 import brickBreaker from "../apps/assets/screenshot-brick-breaker.png";
 import pawsPuzzle from "../apps/assets/screenshot-paws-puzzle.png";
+import junkyardSim from "../apps/assets/screenshot-junkyard-sim.png";
 import blurry from "../apps/assets/screenshot-blurry.png";
 import findMyThing from "../apps/assets/screenshot-fmt.png";
 import weight from "../apps/assets/screenshot-weight.png";
@@ -44,6 +45,14 @@ export const apps: HexaApp[] = [
     category: "games",
     href: "/apps/paws-puzzle",
     image: pawsPuzzle,
+  },
+  {
+    name: "Hurdacı – Junkyard Sim",
+    desc: "Strip 200 scrap cars part by part and turn the yard into a garden. In Turkish.",
+    platform: "Web · Desktop",
+    category: "games",
+    href: "/apps/junkyard-sim",
+    image: junkyardSim,
   },
   {
     name: "Blurry",

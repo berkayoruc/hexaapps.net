@@ -48,7 +48,7 @@ export const apps: HexaApp[] = [
   },
   {
     name: "Hurdacı – Junkyard Sim",
-    desc: "Strip 200 scrap cars part by part and turn the yard into a garden. In Turkish.",
+    desc: "Strip 200 scrap cars part by part and turn the yard into a garden. In English and Turkish.",
     platform: "Web · Desktop",
     category: "games",
     href: "/apps/junkyard-sim",

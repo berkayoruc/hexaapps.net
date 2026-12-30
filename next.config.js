@@ -19,6 +19,11 @@ const nextConfig = {
   },
   async rewrites() {
     return [
+      // Junkyard Sim is a prebuilt static game in public/apps/junkyard-sim.
+      {
+        source: "/apps/junkyard-sim",
+        destination: "/apps/junkyard-sim/index.html",
+      },
       // Vercel serves analytics outside the project's basePath.
       {
         source: `${HARITA_PATH}/_vercel/:path*`,

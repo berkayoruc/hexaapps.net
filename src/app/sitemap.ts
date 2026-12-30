@@ -11,6 +11,7 @@ const EXTRA_PATHS = [
   "/apps/find-my-thing/privacy",
   "/apps/find-my-thing/terms",
   "/apps/harita-2026-alimlari",
+  "/apps/junkyard-sim",
   "/berkay",
   "/alihan",
 ];

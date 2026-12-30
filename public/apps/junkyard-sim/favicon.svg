@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Hurdacı'nın sekme simgesi: tabela yeşili üstünde yamuk, hurda bir araba -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#2f6b62" stroke="#2b2019" stroke-width="4"/>
+  <g transform="rotate(-7 32 36)" stroke="#2b2019" stroke-width="4" stroke-linejoin="round">
+    <path d="M9 45V33q0-4 4-4h5l6-12q1-2 4-2h13q3 0 4 2l5 12h2q4 0 4 4v12z" fill="#ffc53d"/>
+    <path d="M24 29l4.500-8H33v8z" fill="#fff6e2" stroke-width="3"/>
+    <path d="M38.500 21H41l3.500 8h-6z" fill="#fff6e2" stroke-width="3"/>
+  </g>
+  <g stroke="#2b2019" stroke-width="4">
+    <circle cx="21" cy="47" r="7.500" fill="#fff6e2"/>
+    <path d="M40 48h13" stroke="#e4573a" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
